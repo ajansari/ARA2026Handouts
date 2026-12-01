@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>How to download a single file from GitHub</title>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#57606a"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="880" height="420" rx="12" fill="#f6f8fa"/>
+
+  <!-- Panel 1: file list -->
+  <text x="30" y="40" font-size="15" font-weight="700" fill="#24292f">Step 1 — Click the file name</text>
+  <rect x="30" y="56" width="370" height="330" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+  <rect x="30" y="56" width="370" height="36" rx="8" fill="#f6f8fa"/>
+  <text x="46" y="79" font-size="13" fill="#57606a">ARA2026Handouts</text>
+  <g font-size="13" fill="#24292f">
+    <text x="46" y="122">📄 1 Pain Point Worksheet.pdf</text>
+    <text x="46" y="202">📄 3 Guardrails on One Page.pdf</text>
+    <text x="46" y="242">📄 4 Next Thursday.pdf</text>
+    <text x="46" y="282">📄 5 Build Your AI Council.pdf</text>
+    <text x="46" y="322">📄 AIClarityMethod-OnePager.pdf</text>
+    <text x="46" y="362">📄 AIClarityMethod-eBook.pdf</text>
+  </g>
+  <!-- highlighted row -->
+  <rect x="38" y="142" width="354" height="36" rx="6" fill="#fff8c5" stroke="#d1242f" stroke-width="3"/>
+  <text x="46" y="166" font-size="13" font-weight="700" fill="#0969da" text-decoration="underline">📄 2 Which AI, When.pdf</text>
+  <circle cx="370" cy="160" r="13" fill="#d1242f"/>
+  <text x="370" y="165" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+  <g stroke="#d8dee4"><line x1="30" y1="138" x2="400" y2="138"/><line x1="30" y1="182" x2="400" y2="182"/><line x1="30" y1="222" x2="400" y2="222"/><line x1="30" y1="262" x2="400" y2="262"/><line x1="30" y1="302" x2="400" y2="302"/><line x1="30" y1="342" x2="400" y2="342"/></g>
+
+  <!-- Arrow -->
+  <line x1="410" y1="220" x2="460" y2="220" stroke="#57606a" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <!-- Panel 2: file view -->
+  <text x="478" y="40" font-size="15" font-weight="700" fill="#24292f">Step 2 — Click the download icon</text>
+  <rect x="478" y="56" width="372" height="330" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+  <rect x="478" y="56" width="372" height="44" rx="8" fill="#f6f8fa"/>
+  <text x="492" y="83" font-size="12" fill="#57606a">2 Which AI, When.pdf · 830 KB</text>
+  <!-- toolbar -->
+  <rect x="692" y="66" width="44" height="24" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="702" y="83" font-size="12" fill="#24292f">Raw</text>
+  <rect x="742" y="66" width="28" height="24" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="749" y="83" font-size="12" fill="#24292f">⧉</text>
+  <!-- download button highlighted -->
+  <rect x="772" y="62" width="36" height="32" rx="7" fill="#fff8c5" stroke="#d1242f" stroke-width="3"/>
+  <text x="781" y="84" font-size="15" font-weight="700" fill="#24292f">⬇</text>
+  <circle cx="828" cy="78" r="13" fill="#d1242f"/>
+  <text x="828" y="83" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+  <!-- tooltip -->
+  <rect x="690" y="104" width="140" height="26" rx="6" fill="#24292f"/>
+  <text x="702" y="122" font-size="12" fill="#ffffff">Download raw file</text>
+  <!-- PDF preview -->
+  <rect x="528" y="146" width="272" height="222" rx="4" fill="#f6f8fa" stroke="#d0d7de"/>
+  <rect x="552" y="166" width="160" height="14" rx="3" fill="#8c959f"/>
+  <rect x="552" y="194" width="224" height="8" rx="3" fill="#d0d7de"/>
+  <rect x="552" y="212" width="210" height="8" rx="3" fill="#d0d7de"/>
+  <rect x="552" y="230" width="220" height="8" rx="3" fill="#d0d7de"/>
+  <rect x="552" y="260" width="100" height="80" rx="4" fill="#ddf4ff"/>
+  <rect x="664" y="260" width="112" height="80" rx="4" fill="#dafbe1"/>
+</svg>

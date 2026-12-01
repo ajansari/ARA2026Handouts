@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="470" viewBox="0 0 880 470" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title>How to download all files as a ZIP from GitHub</title>
+  <!-- Frame -->
+  <rect x="0" y="0" width="880" height="470" rx="12" fill="#f6f8fa"/>
+  <rect x="20" y="20" width="840" height="430" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <!-- Browser bar -->
+  <rect x="20" y="20" width="840" height="40" rx="10" fill="#eaeef2"/>
+  <rect x="20" y="50" width="840" height="10" fill="#eaeef2"/>
+  <circle cx="44" cy="40" r="6" fill="#ff5f57"/><circle cx="64" cy="40" r="6" fill="#febc2e"/><circle cx="84" cy="40" r="6" fill="#28c840"/>
+  <rect x="110" y="29" width="420" height="22" rx="11" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="124" y="45" font-size="13" fill="#57606a">github.com/ajansari/ARA2026Handouts</text>
+
+  <!-- Repo header -->
+  <text x="44" y="96" font-size="18" fill="#0969da">ajansari / <tspan font-weight="700">ARA2026Handouts</tspan></text>
+  <rect x="44" y="114" width="96" height="30" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="58" y="134" font-size="13" fill="#24292f">⎇ main ▾</text>
+
+  <!-- Code button (highlighted) -->
+  <rect x="716" y="110" width="104" height="36" rx="8" fill="none" stroke="#d1242f" stroke-width="3"/>
+  <rect x="720" y="114" width="96" height="30" rx="6" fill="#1f883d"/>
+  <text x="742" y="134" font-size="13" font-weight="600" fill="#ffffff">&lt;&gt; Code ▾</text>
+  <circle cx="700" cy="128" r="13" fill="#d1242f"/>
+  <text x="700" y="133" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+
+  <!-- File list -->
+  <rect x="44" y="160" width="540" height="270" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+  <rect x="44" y="160" width="540" height="36" rx="6" fill="#f6f8fa"/>
+  <text x="60" y="183" font-size="13" fill="#57606a">AJ Ansari  Add presentation slide deck</text>
+  <g font-size="13" fill="#24292f">
+    <text x="60" y="222">📄 1 Pain Point Worksheet.pdf</text>
+    <text x="60" y="252">📄 2 Which AI, When.pdf</text>
+    <text x="60" y="282">📄 3 Guardrails on One Page.pdf</text>
+    <text x="60" y="312">📄 4 Next Thursday.pdf</text>
+    <text x="60" y="342">📄 5 Build Your AI Council.pdf</text>
+    <text x="60" y="372">📄 AIClarityMethod-eBook.pdf</text>
+    <text x="60" y="402">📄 Slidedeck - AI Without the Price Tag-vFinal.pdf</text>
+  </g>
+  <g stroke="#d8dee4"><line x1="44" y1="232" x2="584" y2="232"/><line x1="44" y1="262" x2="584" y2="262"/><line x1="44" y1="292" x2="584" y2="292"/><line x1="44" y1="322" x2="584" y2="322"/><line x1="44" y1="352" x2="584" y2="352"/><line x1="44" y1="382" x2="584" y2="382"/></g>
+
+  <!-- Dropdown -->
+  <rect x="540" y="154" width="290" height="236" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+  <rect x="540" y="154" width="290" height="40" rx="8" fill="#f6f8fa"/>
+  <text x="560" y="179" font-size="13" font-weight="600" fill="#24292f">Local</text>
+  <text x="620" y="179" font-size="13" fill="#57606a">Codespaces</text>
+  <line x1="552" y1="192" x2="600" y2="192" stroke="#fd8c73" stroke-width="2"/>
+  <text x="560" y="218" font-size="13" font-weight="600" fill="#24292f">Clone</text>
+  <rect x="560" y="228" width="250" height="28" rx="6" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text x="570" y="247" font-size="11" fill="#57606a">https://github.com/ajansari/ARA2026…</text>
+  <line x1="540" y1="276" x2="830" y2="276" stroke="#d8dee4"/>
+  <text x="560" y="302" font-size="13" fill="#24292f">🖥  Open with GitHub Desktop</text>
+  <!-- Download ZIP (highlighted) -->
+  <rect x="550" y="324" width="270" height="40" rx="6" fill="#fff8c5" stroke="#d1242f" stroke-width="3"/>
+  <text x="566" y="349" font-size="14" font-weight="700" fill="#24292f">⬇  Download ZIP</text>
+  <circle cx="800" cy="344" r="13" fill="#d1242f"/>
+  <text x="800" y="349" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+
+  <!-- Caption -->
+  <text x="540" y="420" font-size="13" fill="#57606a">The ZIP saves to your Downloads folder.</text>
+  <text x="540" y="438" font-size="13" fill="#57606a">Double-click it to unzip.</text>
+</svg>
