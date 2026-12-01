@@ -2,7 +2,7 @@
 
 **2026 ARA Conference & Expo** · ARA Retailer-Only Tech Forum · December 1, 2026 · Austin, Texas
 
-These are the slides and handouts from the session **"AI Without the Price Tag"**, presented by AJ Ansari at the [Agricultural Retailers Association (ARA) 2026 Conference & Expo](https://www.aradc.org/2026-conference-expo) (December 1–3, 2026).
+These are the slides and handouts from the session **"AI Without the Price Tag"**, presented by **[AJ Ansari](https://linkedin.com/in/ajansari)** at the [Agricultural Retailers Association (ARA) 2026 Conference & Expo](https://www.aradc.org/2026-conference-expo) (December 1–3, 2026).
 
 *Stop funding AI Theater. Start AI that Delivers.*
 
